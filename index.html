@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio Raihan</title>
+
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<script src="https://unpkg.com/scrollreveal"></script>
+</head>
+
+<body>
+
+<!-- LOADING SCREEN -->
+<div class="loader">
+    <h1>Loading...</h1>
+</div>
+
+<!-- NAVBAR -->
+<nav>
+    <h2 class="logo">MyPortfolio</h2>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#project">Project</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+    <div class="hero-text">
+        <h1>Halo, Saya <span>Raihan Afreza Sagala</span></h1>
+        <h2>Saya seorang <span class="typing"></span></h2>
+        <a href="#project" class="btn">Lihat Project</a>
+    </div>
+
+    <div class="hero-img">
+        <img src="saya.jpg.jpeg">
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        Saya memiliki minat dalam pengembangan website, multimedia, dan teknologi digital.
+    </p>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+    <h2>Skills</h2>
+
+    <div class="skill-box">
+        <p>HTML</p>
+        <div class="bar"><div class="fill html"></div></div>
+
+        <p>CSS</p>
+        <div class="bar"><div class="fill css"></div></div>
+
+        <p>JavaScript</p>
+        <div class="bar"><div class="fill js"></div></div>
+    </div>
+</section>
+
+<!-- PROJECT -->
+<section id="project">
+    <h2>Project</h2>
+
+    <div class="grid">
+        <div class="card">
+            <img src="masjid.jpg.jpeg" alt="Masjid" class="project-img">
+            <h3>Website SIMKM Masjid</h3>
+            <p>Website untuk manajemen Masjid.</p>
+        </div>
+
+        <div class="card">
+            <img src="yaya.jpg.png" alt="Yaya" class="project-img">
+            <h3>Coding Website</h3>
+            <p>Tampilan source code dari pengembangan website Portofolio Menggunakan HTML, CSS, dan JavaScript👍.
+
+.</p>
+        </div>
+
+        <div class="card video-card">
+            <div class="video-shell">
+                <video id="projectVideo" class="project-video" preload="metadata" poster="yaya.jpg.png">
+                    <source src="vidio.mp4.mp4" type="video/mp4">
+                    Browser Anda tidak mendukung video.
+                </video>
+                <div class="video-overlay" id="videoOverlay">
+                    <button type="button" class="video-play-btn" id="playPauseBtn" aria-label="Putar video">▶</button>
+                </div>
+            </div>
+            <div class="video-controls">
+                <button type="button" class="video-btn" id="playToggleBtn">Play</button>
+                <button type="button" class="video-btn" id="fullscreenBtn">Layar Penuh</button>
+            </div>
+            <h3>Video Project</h3>
+            <p>Video Hasil Codingan Yang Dibuat.</p>
+        </div>
+    </div>
+
+    <div class="music-player">
+        <h3>🎵 Audio</h3>
+        <audio controls>
+            <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+            Browser Anda tidak mendukung audio.
+        </audio>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <h2>Contact</h2>
+
+    <form id="contactForm">
+        <input id="name" name="name" type="text" placeholder="Nama" required>
+        <input id="email" name="email" type="email" placeholder="Email" required>
+        <textarea id="message" name="message" placeholder="Pesan" required></textarea>
+        <button type="submit">Kirim</button>
+        <p id="formStatus" class="form-status"></p>
+    </form>
+</section>
+
+<!-- TOAST NOTIFICATION -->
+<div id="toastNotification" class="toast-notification" role="status" aria-live="polite">
+    <span class="toast-icon">✓</span>
+    <div>
+        <strong>Pesan Terkirim</strong>
+        <p>Terima kasih! Pesan Anda sedang dipersiapkan untuk dikirim ke email.</p>
+    </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Raihan Afreza Sagala | Portfolio</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
